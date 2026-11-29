@@ -147,13 +147,6 @@
     "kickoff": "20:00"
   },
   {
-    "slotType": "weekend",
-    "date": "2026-11-29",
-    "category": "premier-league",
-    "label": "Arsenal (A)",
-    "kickoff": "16:30"
-  },
-  {
     "slotType": "midweek",
     "date": "2026-12-02",
     "category": "premier-league",
