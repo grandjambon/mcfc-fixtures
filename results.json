@@ -531,5 +531,33 @@
       "startingXI": [],
       "substitutions": []
     }
+  },
+  "2026-11-29_Arsenal_v_Man City": {
+    "date": "2026-11-29",
+    "matchId": 560654,
+    "homeTeam": "Arsenal",
+    "awayTeam": "Man City",
+    "isHome": false,
+    "score": {
+      "fullTime": {
+        "home": 2,
+        "away": 2
+      },
+      "halfTime": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    "goals": [],
+    "homeLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    },
+    "awayLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    }
   }
 }
