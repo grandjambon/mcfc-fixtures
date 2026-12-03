@@ -559,5 +559,33 @@
       "startingXI": [],
       "substitutions": []
     }
+  },
+  "2026-12-02_Man City_v_Leeds United": {
+    "date": "2026-12-02",
+    "matchId": 560669,
+    "homeTeam": "Man City",
+    "awayTeam": "Leeds United",
+    "isHome": true,
+    "score": {
+      "fullTime": {
+        "home": 2,
+        "away": 0
+      },
+      "halfTime": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    "goals": [],
+    "homeLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    },
+    "awayLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    }
   }
 }
