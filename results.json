@@ -615,5 +615,33 @@
       "startingXI": [],
       "substitutions": []
     }
+  },
+  "2026-12-08_Bar\u00e7a_v_Man City": {
+    "date": "2026-12-08",
+    "matchId": 575415,
+    "homeTeam": "Bar\u00e7a",
+    "awayTeam": "Man City",
+    "isHome": false,
+    "score": {
+      "fullTime": {
+        "home": 2,
+        "away": 1
+      },
+      "halfTime": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    "goals": [],
+    "homeLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    },
+    "awayLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    }
   }
 }

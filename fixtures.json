@@ -168,6 +168,13 @@
     "kickoff": "20:00"
   },
   {
+    "slotType": "midweek",
+    "date": "2026-12-08",
+    "category": "champions-league",
+    "label": "Bar\u00e7a (A) \u00b7 CL MD6",
+    "kickoff": "20:00"
+  },
+  {
     "slotType": "weekend",
     "date": "2026-12-12",
     "category": "premier-league",
