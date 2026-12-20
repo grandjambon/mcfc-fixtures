@@ -671,5 +671,33 @@
       "startingXI": [],
       "substitutions": []
     }
+  },
+  "2026-12-19_Man City_v_Hull City": {
+    "date": "2026-12-19",
+    "matchId": 560696,
+    "homeTeam": "Man City",
+    "awayTeam": "Hull City",
+    "isHome": true,
+    "score": {
+      "fullTime": {
+        "home": 2,
+        "away": 1
+      },
+      "halfTime": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    "goals": [],
+    "homeLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    },
+    "awayLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    }
   }
 }
