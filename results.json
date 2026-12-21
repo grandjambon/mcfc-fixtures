@@ -672,6 +672,34 @@
       "substitutions": []
     }
   },
+  "2026-12-15_Man City_v_Bradford City": {
+    "date": "2026-12-15",
+    "matchId": null,
+    "homeTeam": "Man City",
+    "awayTeam": "Bradford City",
+    "isHome": true,
+    "score": {
+      "fullTime": {
+        "home": 5,
+        "away": 0
+      },
+      "halfTime": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    "goals": [],
+    "homeLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    },
+    "awayLineup": {
+      "formation": null,
+      "startingXI": [],
+      "substitutions": []
+    }
+  },
   "2026-12-19_Man City_v_Hull City": {
     "date": "2026-12-19",
     "matchId": 560696,
