@@ -281,17 +281,17 @@
   },
   {
     "slotType": "weekend",
-    "date": "2027-02-06",
+    "date": "2027-02-07",
     "category": "premier-league",
     "label": "Fulham (A)",
-    "kickoff": "15:00"
+    "kickoff": "14:00"
   },
   {
     "slotType": "midweek",
     "date": "2027-02-10",
     "category": "premier-league",
     "label": "Tottenham (A)",
-    "kickoff": "20:00"
+    "kickoff": "20:15"
   },
   {
     "slotType": "weekend",
@@ -305,14 +305,14 @@
     "date": "2027-02-20",
     "category": "premier-league",
     "label": "Newcastle (H)",
-    "kickoff": "15:00"
+    "kickoff": "17:30"
   },
   {
     "slotType": "weekend",
     "date": "2027-02-27",
     "category": "premier-league",
     "label": "Hull City (A)",
-    "kickoff": "15:00"
+    "kickoff": "12:30"
   },
   {
     "slotType": "midweek",
